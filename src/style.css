@@ -1,0 +1,27 @@
+:root {
+  background: #fbf8ef;
+  color: #222e27;
+  font-family: system-ui, "PingFang SC", sans-serif;
+  line-height: 1.75;
+}
+body { margin: 0; }
+main { width: min(100% - 40px, 760px); margin: auto; }
+header, nav { display: flex; align-items: center; }
+header { justify-content: space-between; padding: 18px 0; border-bottom: 1px solid #dadacf; font-size: 14px; }
+strong { font-size: 24px; letter-spacing: -.05em; }
+strong span { font-size: 12px; vertical-align: top; }
+span { color: #f15c20; }
+section { padding: clamp(30px, 6vw, 68px) 0 32px; }
+h1, h2 { line-height: 1.25; letter-spacing: -.035em; margin: 14px 0; }
+h1 { font-size: clamp(30px, 8.7vw, 64px); }
+h2 { font-size: clamp(21px, 5vw, 30px); }
+p { max-width: 34em; color: #47564c; margin: 0; }
+.kicker, small, b { font-size: 14px; font-weight: 650; color: #a13b13; }
+nav { gap: 8px; }
+button { font: inherit; font-size: 15px; min-height: 44px; padding: 0 1em; border: 1px solid #d7d8cc; color: inherit; background: transparent; border-radius: 30px; cursor: pointer; }
+button[aria-pressed=true] { background: #223e31; color: white; border-color: #223e31; }
+article { margin-top: 16px; padding: clamp(20px, 5vw, 36px); border-radius: 20px; background: white; }
+aside { margin-top: 22px; border-top: 1px solid #eee9de; padding-top: 18px; }
+b { display: block; }
+footer { padding: 22px 0; text-align: center; font-size: 13px; color: #626b60; }
+@media (max-width: 380px) { button { flex: 1; padding: 0; } }
